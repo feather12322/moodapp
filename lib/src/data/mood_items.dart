@@ -1,0 +1,66 @@
+import 'package:flutter/material.dart';
+
+import '../models/mood_item.dart';
+
+const List<MoodItem> moodItems = [
+  MoodItem(
+    type: MoodType.happy,
+    label: '开心',
+    emoji: '😊',
+    description: '今天有小小的甜',
+    message: '今日快乐满满、要保持好心情~',
+    messageColor: Color(0xFFC8962E),
+    gradient: [Color(0xFFFFF8F2), Color(0xFFFFE4B5), Color(0xFFFFDDE6)],
+    accent: Color(0xFFF6B85F),
+  ),
+  MoodItem(
+    type: MoodType.sad,
+    label: '难过',
+    emoji: '😢',
+    description: '有一点想被抱抱',
+    message: '难过只是暂时的，相信一切都会变好',
+    messageColor: Color(0xFF6E7A8A),
+    gradient: [Color(0xFFEFF5FB), Color(0xFFDDE8F2), Color(0xFFF6F4F1)],
+    accent: Color(0xFF8FA8C4),
+  ),
+  MoodItem(
+    type: MoodType.restless,
+    label: '烦躁',
+    emoji: '😣',
+    description: '脑袋有些打结',
+    message: '平复心情，深呼吸去解决问题',
+    messageColor: Color(0xFF5B8DEF),
+    gradient: [Color(0xFFFFECE3), Color(0xFFFFD7CF), Color(0xFFE6F2FF)],
+    accent: Color(0xFF7BA7F5),
+  ),
+  MoodItem(
+    type: MoodType.angry,
+    label: '愤怒',
+    emoji: '😠',
+    description: '情绪正在升温',
+    message: '不要让愤怒冲昏头脑，需要冷静一下',
+    messageColor: Color(0xFFD85A5A),
+    gradient: [Color(0xFFFFF2EF), Color(0xFFFFC6B8), Color(0xFFFFE1D5)],
+    accent: Color(0xFFE87362),
+  ),
+  MoodItem(
+    type: MoodType.calm,
+    label: '平静',
+    emoji: '😌',
+    description: '呼吸刚刚好',
+    message: '平凡即是喜乐，平稳即是幸福',
+    messageColor: Color(0xFFFFFFFF),
+    gradient: [Color(0xFFAED6F1), Color(0xFFC8E8DD), Color(0xFFF8FCF8)],
+    accent: Color(0xFF6CBF9D),
+  ),
+  MoodItem(
+    type: MoodType.tired,
+    label: '疲倦',
+    emoji: '😴',
+    description: '需要慢一点',
+    message: '不要劳累自己，适度的可以休息',
+    messageColor: Color(0xFFBFA7FF),
+    gradient: [Color(0xFF292B4A), Color(0xFF4C4A78), Color(0xFF171829)],
+    accent: Color(0xFFBFA7FF),
+  ),
+];
